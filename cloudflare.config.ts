@@ -9,10 +9,7 @@ export default defineConfig({
       htmlHandling: "auto-trailing-slash",
       notFoundHandling: "none",
     },
-    domains: [
-      "www.dscsrm.com",
-      "dscsrm.com",
-    ],
+    workersDev: true,
     observability: {
       enabled: true,
       traces: {
