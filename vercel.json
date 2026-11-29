@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "web-26-27-latest.vercel.app"
+        }
+      ],
+      "destination": "https://www.dscsrm.com/$1",
+      "permanent": true
+    }
+  ]
+}
