@@ -296,6 +296,7 @@ export default function TeamShowcase({ initialMembers }: TeamShowcaseProps) {
           <div className="team-image-container">
             {m.image ? (
               <img
+                key={m.image}
                 src={m.image}
                 alt={m.name}
                 className="team-member-image"
