@@ -47,4 +47,7 @@ dist/
 # Vite/Astro cache
 .vite/
 .vercel
+.cloudflare/
+.wrangler/
+.dev.vars*
 .env*
